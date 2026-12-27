@@ -1,5 +1,7 @@
 # VC Deal Pipeline
 
+![VC deal pipeline: from first intro to the investment committee](docs/cover.png)
+
 [![tests](https://github.com/aradyaacovi/vc-deal-pipeline/actions/workflows/test.yml/badge.svg)](https://github.com/aradyaacovi/vc-deal-pipeline/actions/workflows/test.yml)
 
 [![license](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
@@ -7,9 +9,7 @@
 
 **An analyst workflow tool for a student VC fund: every startup moves through the same checklist, each step has a ready-made text, the analyst fills in a traffic-light form, meetings are booked from shared availability, a manager sees exceptions without editing anything, and an analytics tab turns the pipeline into measured KPIs.**
 
-This is a fictional demo: a made-up fund ("Example Ventures") with invented companies. Run it locally as described below; data stays in your browser.
-
-![My deals](docs/screenshots/pipeline.png)
+This is a fictional demo: a made-up fund ("Example Ventures") with invented companies. Run it locally as described below; data stays in your browser. A newer version, in Hebrew, runs live in [my portfolio](https://aradyaacovi.github.io/#p-dealflow).
 
 | Deal page | Manager overview |
 | --- | --- |
@@ -21,7 +21,7 @@ This is a fictional demo: a made-up fund ("Example Ventures") with invented comp
 
 ## The problem
 
-In a student VC fund, analysts guide early-stage startups from a first intro to the investment committee. Without a shared process, steps get skipped, startups go quiet, forms arrive incomplete, and a manager has to ask around to learn the state of things. This tool is a generic version of the workflow I built and use: one process for every startup, drafts instead of blank pages, and a manager view made of exceptions.
+In a student VC fund, analysts guide early-stage startups from a first intro to the investment committee. Without a shared process, steps get skipped, startups go quiet, forms arrive incomplete, and a manager has to ask around to learn the state of things. This tool is a generic version of a workflow I designed: one process for every startup, drafts instead of blank pages, and a manager view made of exceptions.
 
 The product decisions come from my own work mentoring startups in a university fund. Everything in this repository is generic and fictional.
 
@@ -85,12 +85,12 @@ This is a front-end demo. There is **no backend and no authentication**: roles a
 git clone https://github.com/aradyaacovi/vc-deal-pipeline.git
 cd vc-deal-pipeline
 npm start        # http://localhost:8080
-npm test         # 43 unit tests, Node 20+, no install needed
+npm test         # 45 unit tests, Node 20+, no install needed
 ```
 
 ## Tests
 
-43 tests, all passing in CI. The suite covers the checklist and phase progress, activity logging, analyst isolation and manager read-only access, quiet and due-soon detection, the P0 light rule, form blockers, open questions, availability matching with a double-booking rejection, drafts, exception tiles, workload counts, and CSV parsing, validation, export and formula safety, plus KPI and funnel arithmetic, empty-data handling, role-scoped analytics, and each import-cleaning rule. Measured: a 500-row import (the UI limit) is profiled and cleaned in about 2 ms in Node 22. CI runs it on every push.
+45 tests, all passing in CI. The suite covers the checklist and phase progress, activity logging, analyst isolation and manager read-only access, quiet and due-soon detection, the P0 light rule, form blockers, open questions, availability matching with a double-booking rejection, drafts, exception tiles, workload counts, and CSV parsing, validation, export and formula safety, plus KPI and funnel arithmetic, empty-data handling, role-scoped analytics, and each import-cleaning rule. Measured: a 500-row import (the UI limit) is profiled and cleaned in about 2 ms in Node 22. CI runs it on every push.
 
 ## How this was built
 
